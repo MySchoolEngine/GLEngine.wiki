@@ -1,0 +1,1 @@
+Page about architecture of engine. This engine is being build on architecture form two GDC talks given by bungee ([Video 1](https://www.youtube.com/watch?v=0nTDFLMLX9k), [Video 2](https://www.youtube.com/watch?v=v2Q_zHG3vqg))
