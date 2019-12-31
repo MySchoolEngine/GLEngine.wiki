@@ -11,7 +11,12 @@ To define shader you have to define its a structure in XML format. Here is an ex
 ```
 
 # Preprocess
-Right now, my shader system supports only `#include "path"` directive.
+Actual shader preprocessor supports two main features. Include file and macro definitions. It works pretty similarly to the C++ preprocessor. RegExes used to detect preprocessor directives are listed below. 
+Include file looks for the file relative to the parsed *.glsl file, so you can easily find what is going on. Also, it doesn't work recursively right now (this means no #include inside of included file).
+
+## RegExes
+* Includes: ^(#include )\"([^\"]*)\"$
+* Defines: ^(#define )([^\s]*)\s([^\s]+)$
 
 # Live reload
 If you load shader program via C_ShaderManager and you are running in Debug configuration, you can live-edit your shader programmes. The shader program will be reloaded every one second. You can change its code and even its structure in XML.
